@@ -14,6 +14,8 @@ Java FullStack Developer focused on building practical applications with Java, S
 
 ## Featured Projects
 
-- [Advanced Authentication System](https://github.com/prasadmhaskar/Advanced-Authentication-System) — Spring Security, JWT, OAuth2, and Redis.
-- [Distributed Order Processing System](https://github.com/prasadmhaskar/Distributed-Order-Processing-System) — Spring Boot microservices with Kafka.
 - [DocMind AI](https://github.com/prasadmhaskar/DocMind-ai) — A document Q&A application using retrieval-augmented generation, with a React frontend ->> [Live Demo](https://docmind-ai.duckdns.org/)
+- [Distributed Order Processing System](https://github.com/prasadmhaskar/Distributed-Order-Processing-System) — Spring Boot microservices with Kafka.
+- [Advanced Authentication System](https://github.com/prasadmhaskar/Advanced-Authentication-System) — Spring Security, JWT, OAuth2, and Redis.
+
+
