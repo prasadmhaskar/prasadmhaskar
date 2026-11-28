@@ -1,10 +1,10 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:2563EB,100:06B6D4&text=Prasad%20Mhaskar&fontSize=44&fontAlignY=38&desc=Java%20FullStack%20Developer&descAlignY=58" alt="Prasad Mhaskar — Java FullStack Developer" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:2563EB,100:06B6D4&text=Prasad%20Mhaskar&fontSize=44&fontAlignY=38&desc=Java%20FullStack%20Developer&descAlignY=58" alt="Prasad Mhaskar — Java Full Stack Developer" />
 </p>
 
 ## About
 
-Java FullStack Developer focused on building practical applications with Java, Spring Boot, and React.
+Java Full Stack Developer with hands-on experience building and deploying RESTful applications, AI-powered systems and event-driven microservices using Java, Spring Boot, React, PostgreSQL and Apache Kafka. Skilled in backend architecture, distributed transactions, authentication, Retrieval-Augmented Generation (RAG) and AWS deployment.
 
 ## Tech Stack
 
