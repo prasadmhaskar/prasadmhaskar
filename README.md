@@ -10,7 +10,7 @@
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="https://docmind-ai.duckdns.org/chat/1">
-    <img src="https://img.shields.io/badge/AI%20Assistant-7C3AED?style=for-the-badge&logoColor=white" alt="AI Assistant" />
+    <img src="https://img.shields.io/badge/AI%20Assistant-7C3AED?style=for-the-badge&logoColor=white" alt="Personal AI Assistant" />
   </a>
 </p>
 
