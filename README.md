@@ -6,7 +6,7 @@
   Mumbai, India (Open to Remote & Relocation) <br />
   <a href="https://prasadmhaskar.vercel.app">Portfolio</a> |
   <a href="https://www.linkedin.com/in/prasadmhaskar/">LinkedIn</a> |
-  <a href="mailto:your.email@example.com">Email</a>
+  <a href="mailto:prasadmhaskar33@gmail.com">Email</a>
 </p>
 
 Backend-focused Java developer building REST APIs, event-driven microservices, and RAG applications with Spring Boot, PostgreSQL, Redis, Apache Kafka, and AWS. Open to Backend and Full Stack roles.
