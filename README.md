@@ -3,50 +3,30 @@
 </p>
 
 <p align="center">
-  <a href="https://prasadmhaskar.vercel.app">
-    <img src="https://img.shields.io/badge/Portfolio-2563EB?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
-  </a>
-  <a href="https://www.linkedin.com/in/prasadmhaskar/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="https://docmind-ai.duckdns.org/chat/1">
-    <img src="https://img.shields.io/badge/AI%20Assistant-7C3AED?style=for-the-badge&logoColor=white" alt="Personal AI Assistant" />
-  </a>
+  Mumbai, India (Open to Remote & Relocation) <br />
+  <a href="https://prasadmhaskar.vercel.app">Portfolio</a> |
+  <a href="https://www.linkedin.com/in/prasadmhaskar/">LinkedIn</a> |
+  <a href="mailto:your.email@example.com">Email</a>
 </p>
 
-## About
+Backend-focused Java developer building REST APIs, event-driven microservices, and RAG applications with Spring Boot, PostgreSQL, Redis, Apache Kafka, and AWS. Open to Backend and Full Stack roles.
 
-Java Full Stack Developer specializing in backend engineering,
-distributed systems and AI-powered applications.
+---
 
-Hands-on experience building and deploying secure REST APIs,
-event-driven microservices and RAG-based applications using
-Java, Spring Boot, React, PostgreSQL, Apache Kafka and AWS.
+### Tech Stack
+- **Backend:** Java 17/21, Spring Boot, Spring Security, Spring Data JPA, Hibernate, Spring AI, OAuth2, JWT
+- **Data & Infra:** PostgreSQL, pgvector, Redis, Apache Kafka, Docker, AWS EC2, Nginx, Linux, Maven, Git
+- **Frontend:** React, JavaScript, HTML, CSS
 
-Currently open to software development opportunities.
+---
 
-## Tech Stack
+### Featured Projects
 
-<p>
-  <img src="https://skillicons.dev/icons?i=java,spring,react,js,html,css,postgres,redis,kafka,docker,aws,nginx,linux,git,maven&perline=10" alt="Tech Stack" />
-</p>
-
-**Additional Technologies:** Spring AI, Spring Security,
-Hibernate, pgvector, OAuth2, JWT and RAG.
-
-## Featured Projects
-
-- **[DocMind AI](https://github.com/prasadmhaskar/DocMind-ai)**  
-  Full-stack AI document assistant with RAG, hybrid search,
-  OCR, conversation memory and real-time streaming.  
-  Deployed on AWS --> [Live Demo](https://docmind-ai.duckdns.org/)
-
+- **[DocMind AI](https://github.com/prasadmhaskar/DocMind-ai)** ([Live Demo](https://docmind-ai.duckdns.org/))  
+  Full-stack RAG document assistant with async PDF/OCR ingestion, pgvector hybrid search, conversation memory, and real-time streaming. Deployed on AWS.
 
 - **[Distributed Order Processing System](https://github.com/prasadmhaskar/Distributed-Order-Processing-System)**  
-  Event-driven microservices using Apache Kafka, Saga Pattern,
-  Transactional Outbox and idempotent consumers.
+Event-driven microservices using Apache Kafka and PostgreSQL with choreographed Saga compensation, Transactional Outbox, DLQ retries, and idempotent consumers.
 
-  
 - **[Advanced Authentication System](https://github.com/prasadmhaskar/Advanced-Authentication-System)**  
-  Authentication platform featuring JWT, OAuth2, refresh token
-  rotation, Redis rate limiting and risk-based MFA.
+  Stateless JWT auth platform with refresh token rotation, Google/GitHub OAuth2 account linking, Redis rate limiting, and risk-based MFA.
